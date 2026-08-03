@@ -46,7 +46,7 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 
 **Equipe:** Juan Percego Cavassini, Lívia Eduarda Costa Rozendo, Marcos Paulo 
 Fernandes, Maria Eduarda Gomes Silva, Raphael Henrique Cezarani, Thayná da 
-Silva Fraga, Thiago Henrique de Souza Borges, Vinícius da Silva Lemes
+Silva Fraga, Thiago Henrique de Souza Borges, Vinícius da Silva Lemes.
 
-**Orientador:** Pedro Ramires da Silva Amalfi Costa
+**Orientador:** Pedro Ramires da Silva Amalfi Costa.
 
