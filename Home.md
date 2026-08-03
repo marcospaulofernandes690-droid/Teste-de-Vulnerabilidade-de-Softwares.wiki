@@ -40,7 +40,7 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 ## 🔗 Links úteis
 
 - 📄 [README do repositório](https://github.com/marcospaulofernandes690-droid/Teste-de-Vulnerabilidade-de-Softwares/blob/main/README.md)
-- 🖼️ [Protótipo no Figma](link)
+- 🖼️ [Protótipo no Figma](https://www.figma.com/make/rhGMzpcA8vZSJF0eDxTJFl/Prot%C3%B3tipo-TCC-media-fidelidade?fullscreen=1&t=MgkfEEFNrqPn2edp-1&code-node-id=0-9)
 
 ---
 
