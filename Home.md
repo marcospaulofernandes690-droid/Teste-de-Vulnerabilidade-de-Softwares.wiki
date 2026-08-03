@@ -39,7 +39,7 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 ---
 ## 🔗 Links úteis
 
-- 📄 [README do repositório](link)
+- 📄 [README do repositório](README.md)
 - 🖼️ [Protótipo no Figma](link)
 
 ---
