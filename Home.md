@@ -39,7 +39,7 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 ---
 ## 🔗 Links úteis
 
-- 📄 [README do repositório](README.md)
+- 📄 [README do repositório](https://github.com/marcospaulofernandes690-droid/Teste-de-Vulnerabilidade-de-Softwares/blob/main/README.md)
 - 🖼️ [Protótipo no Figma](link)
 
 ---
