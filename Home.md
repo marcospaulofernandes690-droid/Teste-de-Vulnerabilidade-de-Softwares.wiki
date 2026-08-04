@@ -28,7 +28,7 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 | Seção | Conteúdo |
 |---|---|
 | [1. Introdução](1.-Introdução) | Visão geral do projeto e da equipe |
-| [2. Estudo de Viabilidade](link) | Viabilidade operacional, técnica, de cronograma e econômica |
+| [2. Estudo de Viabilidade](2.-Estudo-de-Viabilidade) | Viabilidade operacional, técnica, de cronograma e econômica |
 | [3. Levantamento de Requisitos](link) | Entrevistas, questionários e análise de resultados |
 | [4. Prototipagem](link) | Requisitos, personas, fluxos e protótipo no Figma |
 | [5. Estudo do Cliente](link) | Público-alvo e estratégias de relacionamento |
