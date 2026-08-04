@@ -37,7 +37,7 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 | [8. Legislação e Aspectos Contratuais](link) | Leis, normas e documentos contratuais |
 
 ---
-## 🔗 Links úteis
+## 📎 Links úteis
 
 - 📄 [README do repositório](https://github.com/marcospaulofernandes690-droid/Teste-de-Vulnerabilidade-de-Softwares/blob/main/README.md)
 - 🖼️ [Protótipo no Figma](https://www.figma.com/make/rhGMzpcA8vZSJF0eDxTJFl/Prot%C3%B3tipo-TCC-media-fidelidade?fullscreen=1&t=MgkfEEFNrqPn2edp-1&code-node-id=0-9)
