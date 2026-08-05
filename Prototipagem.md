@@ -256,7 +256,8 @@ Entre as funcionalidades disponíveis estão:
 alterar o nome;
 alterar a foto de perfil;
 visualizar o endereço de e-mail cadastrado;
-verificar o plano contratado, identificando se a conta é Gratuita ou Plus.
+verificar o plano contratado.
+
 10. Configurações
 
 Na tela Configurações, o usuário pode personalizar o funcionamento do sistema conforme suas preferências.
