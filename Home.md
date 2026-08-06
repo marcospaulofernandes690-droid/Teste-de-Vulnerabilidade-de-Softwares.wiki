@@ -33,7 +33,7 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 | [4. Prototipagem](link) | Requisitos, personas, fluxos e protótipo no Figma |
 | [5. Estudo do Cliente](link) | Público-alvo e estratégias de relacionamento |
 | [6. Área de Atuação](link) | Microrregião e plano de expansão |
-| [7. Concorrentes](link) | Análise de concorrentes diretos e indiretos |
+| [7. Concorrentes](7.-Concorrentes) | Análise de concorrentes diretos e indiretos |
 | [8. Legislação e Aspectos Contratuais](link) | Leis, normas e documentos contratuais |
 
 ---
