@@ -32,7 +32,7 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 | [3. Levantamento de Requisitos](3.-Levantamento-de-Requisitos) | Entrevistas, questionários e análise de resultados |
 | [4. Prototipagem](4.-Prototipagem) | Requisitos, personas, fluxos e protótipo no Figma |
 | [5. Estudo do Cliente](5.-Estudo-do-Cliente) | Público-alvo e estratégias de relacionamento |
-| [6. Área de Atuação](6.Área-de-Atuação) | Microrregião e plano de expansão |
+| [6. Área de Atuação](6.-Área-de-Atuação) | Microrregião e plano de expansão |
 | [7. Concorrentes](7.-Concorrentes) | Análise de concorrentes diretos e indiretos |
 | [8. Legislação e Aspectos Contratuais](8.-Legislação-e-Aspectos-Contratuais) | Leis, normas e documentos contratuais |
 
