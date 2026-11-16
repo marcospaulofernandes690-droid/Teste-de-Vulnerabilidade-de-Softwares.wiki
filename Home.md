@@ -48,5 +48,6 @@ Navegue pelas páginas ao lado para acessar cada seção da documentação.
 Fernandes, Maria Eduarda Gomes Silva, Raphael Henrique Cezarani, Thayná da 
 Silva Fraga, Thiago Henrique de Souza Borges, Vinícius da Silva Lemes.
 
-**Orientador:** Pedro Ramires da Silva Amalfi Costa.
+**Orientador:** Pedro Ramires da Silva Amalfi Costa e Fátima Aparecida Tagliaferro 
+Spitti.
 
